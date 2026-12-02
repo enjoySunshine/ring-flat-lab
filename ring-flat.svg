@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="920" viewBox="0 0 1280 920" role="img" aria-label="Ring-flat table cut into ten triangles around a rectangular hole">
+<rect width="1280" height="920" fill="#ffffff"/>
+<rect x="660" y="92" width="600" height="800" rx="18" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="640.0" y="38.0" text-anchor="middle" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="27" font-weight="800" fill="#111827" opacity="1">摊平环表 · 缺角台面十块剖分</text>
+<text x="640.0" y="66.0" text-anchor="middle" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="14" font-weight="400" fill="#64748b" opacity="1">24 个数 / 12 个点；holeIndices=[7]；面积 120 − 24 − 12 = 84，十块面积和也是 84</text>
+<line x1="92.0" y1="736.0" x2="92.0" y2="112.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="144.0" y1="736.0" x2="144.0" y2="112.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="196.0" y1="736.0" x2="196.0" y2="112.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="248.0" y1="736.0" x2="248.0" y2="112.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="300.0" y1="736.0" x2="300.0" y2="112.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="352.0" y1="736.0" x2="352.0" y2="112.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="404.0" y1="736.0" x2="404.0" y2="112.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="456.0" y1="736.0" x2="456.0" y2="112.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="508.0" y1="736.0" x2="508.0" y2="112.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="560.0" y1="736.0" x2="560.0" y2="112.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="612.0" y1="736.0" x2="612.0" y2="112.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="92.0" y1="736.0" x2="612.0" y2="736.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="92.0" y1="684.0" x2="612.0" y2="684.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="92.0" y1="632.0" x2="612.0" y2="632.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="92.0" y1="580.0" x2="612.0" y2="580.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="92.0" y1="528.0" x2="612.0" y2="528.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="92.0" y1="476.0" x2="612.0" y2="476.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="92.0" y1="424.0" x2="612.0" y2="424.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="92.0" y1="372.0" x2="612.0" y2="372.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="92.0" y1="320.0" x2="612.0" y2="320.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="92.0" y1="268.0" x2="612.0" y2="268.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="92.0" y1="216.0" x2="612.0" y2="216.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="92.0" y1="164.0" x2="612.0" y2="164.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<line x1="92.0" y1="112.0" x2="612.0" y2="112.0" stroke="#e8edf3" stroke-width="1" stroke-linecap="round"/>
+<rect x="300" y="112" width="312" height="208" fill="#e5e7eb" fill-opacity="0.62" stroke="#9ca3af" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="456.0" y="216.0" text-anchor="middle" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="16" font-weight="800" fill="#6b7280" opacity="1">缺角 6×4 = 24</text>
+<polygon points="92.0,736.0 612.0,736.0 612.0,320.0 300.0,320.0 300.0,112.0 92.0,112.0 92.0,736.0" fill="#fff3c4" fill-opacity="0.92" stroke="none"/>
+<polygon points="92.0,736.0 196.0,632.0 196.0,476.0" fill="#2563eb" fill-opacity="0.25" stroke="#334155" stroke-width="1.15" stroke-linejoin="round"/>
+<polygon points="404.0,632.0 196.0,632.0 92.0,736.0" fill="#d97706" fill-opacity="0.25" stroke="#334155" stroke-width="1.15" stroke-linejoin="round"/>
+<polygon points="404.0,632.0 92.0,736.0 612.0,736.0" fill="#059669" fill-opacity="0.25" stroke="#334155" stroke-width="1.15" stroke-linejoin="round"/>
+<polygon points="404.0,632.0 612.0,736.0 612.0,320.0" fill="#dc2626" fill-opacity="0.25" stroke="#334155" stroke-width="1.15" stroke-linejoin="round"/>
+<polygon points="300.0,320.0 300.0,112.0 92.0,112.0" fill="#7c3aed" fill-opacity="0.25" stroke="#334155" stroke-width="1.15" stroke-linejoin="round"/>
+<polygon points="92.0,112.0 92.0,736.0 196.0,476.0" fill="#0891b2" fill-opacity="0.25" stroke="#334155" stroke-width="1.15" stroke-linejoin="round"/>
+<polygon points="92.0,112.0 196.0,476.0 404.0,476.0" fill="#c2410c" fill-opacity="0.25" stroke="#334155" stroke-width="1.15" stroke-linejoin="round"/>
+<polygon points="404.0,476.0 404.0,632.0 612.0,320.0" fill="#16a34a" fill-opacity="0.25" stroke="#334155" stroke-width="1.15" stroke-linejoin="round"/>
+<polygon points="404.0,476.0 612.0,320.0 300.0,320.0" fill="#db2777" fill-opacity="0.25" stroke="#334155" stroke-width="1.15" stroke-linejoin="round"/>
+<polygon points="404.0,476.0 300.0,320.0 92.0,112.0" fill="#4f46e5" fill-opacity="0.25" stroke="#334155" stroke-width="1.15" stroke-linejoin="round"/>
+<rect x="196" y="476" width="208" height="156" fill="#ffffff" stroke="none"/>
+<line x1="300.0" y1="554.0" x2="196.0" y2="632.0" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="7 5"/>
+<line x1="300.0" y1="554.0" x2="404.0" y2="476.0" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="240.0" y="597.0" text-anchor="end" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12" font-weight="800" fill="#b91c1c" opacity="1" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">d²=6.25</text>
+<text x="360.0" y="511.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12" font-weight="800" fill="#b91c1c" opacity="1" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">d²=6.25</text>
+<polygon points="92.0,736.0 612.0,736.0 612.0,320.0 300.0,320.0 300.0,112.0 92.0,112.0 92.0,736.0" fill="none" stroke="#111827" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="196.0,632.0 404.0,632.0 404.0,476.0 196.0,476.0 196.0,632.0" fill="none" stroke="#111827" stroke-width="2.8" stroke-linejoin="round"/>
+<line x1="287.0" y1="554.0" x2="313.0" y2="554.0" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="300.0" y1="541.0" x2="300.0" y2="567.0" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="300.0" cy="554.0" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="300.0" y="585.0" text-anchor="middle" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="14" font-weight="800" fill="#b91c1c" opacity="1" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">洞心 (4, 3.5) 留空</text>
+<circle cx="92.0" cy="736.0" r="4.6" fill="#111827" stroke="#ffffff" stroke-width="1.7"/>
+<text x="83.0" y="760.0" text-anchor="end" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#111827" opacity="1" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">0 (0,0)</text>
+<circle cx="612.0" cy="736.0" r="4.6" fill="#111827" stroke="#ffffff" stroke-width="1.7"/>
+<text x="621.0" y="760.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#111827" opacity="1" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">1 (10,0)</text>
+<circle cx="612.0" cy="320.0" r="4.6" fill="#111827" stroke="#ffffff" stroke-width="1.7"/>
+<text x="622.0" y="324.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#111827" opacity="1" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2 (10,8)</text>
+<circle cx="300.0" cy="320.0" r="4.6" fill="#111827" stroke="#ffffff" stroke-width="1.7"/>
+<text x="312.0" y="342.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#111827" opacity="1" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">3 (4,8)</text>
+<circle cx="300.0" cy="112.0" r="4.6" fill="#111827" stroke="#ffffff" stroke-width="1.7"/>
+<text x="300.0" y="98.0" text-anchor="middle" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#111827" opacity="1" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">4 (4,12)</text>
+<circle cx="92.0" cy="112.0" r="4.6" fill="#111827" stroke="#ffffff" stroke-width="1.7"/>
+<text x="83.0" y="102.0" text-anchor="end" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#111827" opacity="1" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">5 (0,12)</text>
+<circle cx="196.0" cy="632.0" r="4.6" fill="#111827" stroke="#ffffff" stroke-width="1.7"/>
+<text x="186.0" y="656.0" text-anchor="end" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#111827" opacity="1" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">7/11 (2,2)</text>
+<circle cx="404.0" cy="632.0" r="4.6" fill="#111827" stroke="#ffffff" stroke-width="1.7"/>
+<text x="404.0" y="657.0" text-anchor="middle" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#111827" opacity="1" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">8 (6,2)</text>
+<circle cx="404.0" cy="476.0" r="4.6" fill="#111827" stroke="#ffffff" stroke-width="1.7"/>
+<text x="394.0" y="464.0" text-anchor="end" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#111827" opacity="1" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">9 (6,5)</text>
+<circle cx="196.0" cy="476.0" r="4.6" fill="#111827" stroke="#ffffff" stroke-width="1.7"/>
+<text x="186.0" y="467.0" text-anchor="end" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#111827" opacity="1" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">10 (2,5)</text>
+<circle cx="161.3" cy="614.7" r="17" fill="#2563eb" stroke="#ffffff" stroke-width="2.6"/>
+<text x="161.3" y="620.2" text-anchor="middle" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="16" font-weight="800" fill="#ffffff" opacity="1">1</text>
+<circle cx="230.7" cy="666.7" r="17" fill="#d97706" stroke="#ffffff" stroke-width="2.6"/>
+<text x="230.7" y="672.2" text-anchor="middle" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="16" font-weight="800" fill="#ffffff" opacity="1">2</text>
+<circle cx="369.3" cy="701.3" r="17" fill="#059669" stroke="#ffffff" stroke-width="2.6"/>
+<text x="369.3" y="706.8" text-anchor="middle" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="16" font-weight="800" fill="#ffffff" opacity="1">3</text>
+<circle cx="542.7" cy="562.7" r="17" fill="#dc2626" stroke="#ffffff" stroke-width="2.6"/>
+<text x="542.7" y="568.2" text-anchor="middle" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="16" font-weight="800" fill="#ffffff" opacity="1">4</text>
+<circle cx="230.7" cy="181.3" r="17" fill="#7c3aed" stroke="#ffffff" stroke-width="2.6"/>
+<text x="230.7" y="186.8" text-anchor="middle" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="16" font-weight="800" fill="#ffffff" opacity="1">5</text>
+<circle cx="126.7" cy="441.3" r="17" fill="#0891b2" stroke="#ffffff" stroke-width="2.6"/>
+<text x="126.7" y="446.8" text-anchor="middle" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="16" font-weight="800" fill="#ffffff" opacity="1">6</text>
+<circle cx="230.7" cy="354.7" r="17" fill="#c2410c" stroke="#ffffff" stroke-width="2.6"/>
+<text x="230.7" y="360.2" text-anchor="middle" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="16" font-weight="800" fill="#ffffff" opacity="1">7</text>
+<circle cx="473.3" cy="476.0" r="17" fill="#16a34a" stroke="#ffffff" stroke-width="2.6"/>
+<text x="473.3" y="481.5" text-anchor="middle" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="16" font-weight="800" fill="#ffffff" opacity="1">8</text>
+<circle cx="438.7" cy="372.0" r="17" fill="#db2777" stroke="#ffffff" stroke-width="2.6"/>
+<text x="438.7" y="377.5" text-anchor="middle" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="16" font-weight="800" fill="#ffffff" opacity="1">9</text>
+<circle cx="265.3" cy="302.7" r="17" fill="#4f46e5" stroke="#ffffff" stroke-width="2.6"/>
+<text x="265.3" y="308.2" text-anchor="middle" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="16" font-weight="800" fill="#ffffff" opacity="1">10</text>
+<text x="690.0" y="132.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="20" font-weight="800" fill="#111827" opacity="1">十块台账（题面次序 = Earcut 输出次序）</text>
+<text x="690.0" y="158.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" opacity="1">编号为 12 点平坦表的零基下标；面积单位为平方。</text>
+<text x="724.0" y="190.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12" font-weight="800" fill="#94a3b8" opacity="1">#</text>
+<text x="766.0" y="190.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12" font-weight="800" fill="#94a3b8" opacity="1">面积</text>
+<text x="812.0" y="190.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12" font-weight="800" fill="#94a3b8" opacity="1">指数三元组</text>
+<text x="910.0" y="190.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12" font-weight="800" fill="#94a3b8" opacity="1">坐标三元组</text>
+<line x1="690.0" y1="202.0" x2="1230.0" y2="202.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="690" y="210" width="22" height="22" rx="6" fill="#2563eb"/>
+<text x="724.0" y="227.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#111827" opacity="1">01</text>
+<text x="766.0" y="227.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#2563eb" opacity="1">3</text>
+<text x="812.0" y="227.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" font-weight="400" fill="#334155" opacity="1">[0, 11, 10]</text>
+<text x="910.0" y="227.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="11.4" font-weight="400" fill="#334155" opacity="1">(0,0)→(2,2)→(2,5)</text>
+<rect x="690" y="258" width="22" height="22" rx="6" fill="#d97706"/>
+<text x="724.0" y="275.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#111827" opacity="1">02</text>
+<text x="766.0" y="275.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#d97706" opacity="1">4</text>
+<text x="812.0" y="275.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" font-weight="400" fill="#334155" opacity="1">[8, 11, 0]</text>
+<text x="910.0" y="275.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="11.4" font-weight="400" fill="#334155" opacity="1">(6,2)→(2,2)→(0,0)</text>
+<rect x="690" y="306" width="22" height="22" rx="6" fill="#059669"/>
+<text x="724.0" y="323.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#111827" opacity="1">03</text>
+<text x="766.0" y="323.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#059669" opacity="1">10</text>
+<text x="812.0" y="323.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" font-weight="400" fill="#334155" opacity="1">[8, 0, 1]</text>
+<text x="910.0" y="323.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="11.4" font-weight="400" fill="#334155" opacity="1">(6,2)→(0,0)→(10,0)</text>
+<rect x="690" y="354" width="22" height="22" rx="6" fill="#dc2626"/>
+<text x="724.0" y="371.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#111827" opacity="1">04</text>
+<text x="766.0" y="371.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#dc2626" opacity="1">16</text>
+<text x="812.0" y="371.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" font-weight="400" fill="#334155" opacity="1">[8, 1, 2]</text>
+<text x="910.0" y="371.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="11.4" font-weight="400" fill="#334155" opacity="1">(6,2)→(10,0)→(10,8)</text>
+<rect x="690" y="402" width="22" height="22" rx="6" fill="#7c3aed"/>
+<text x="724.0" y="419.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#111827" opacity="1">05</text>
+<text x="766.0" y="419.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#7c3aed" opacity="1">8</text>
+<text x="812.0" y="419.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" font-weight="400" fill="#334155" opacity="1">[3, 4, 5]</text>
+<text x="910.0" y="419.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="11.4" font-weight="400" fill="#334155" opacity="1">(4,8)→(4,12)→(0,12)</text>
+<rect x="690" y="450" width="22" height="22" rx="6" fill="#0891b2"/>
+<text x="724.0" y="467.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#111827" opacity="1">06</text>
+<text x="766.0" y="467.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#0891b2" opacity="1">12</text>
+<text x="812.0" y="467.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" font-weight="400" fill="#334155" opacity="1">[5, 0, 10]</text>
+<text x="910.0" y="467.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="11.4" font-weight="400" fill="#334155" opacity="1">(0,12)→(0,0)→(2,5)</text>
+<rect x="690" y="498" width="22" height="22" rx="6" fill="#c2410c"/>
+<text x="724.0" y="515.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#111827" opacity="1">07</text>
+<text x="766.0" y="515.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#c2410c" opacity="1">14</text>
+<text x="812.0" y="515.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" font-weight="400" fill="#334155" opacity="1">[5, 10, 9]</text>
+<text x="910.0" y="515.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="11.4" font-weight="400" fill="#334155" opacity="1">(0,12)→(2,5)→(6,5)</text>
+<rect x="690" y="546" width="22" height="22" rx="6" fill="#16a34a"/>
+<text x="724.0" y="563.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#111827" opacity="1">08</text>
+<text x="766.0" y="563.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#16a34a" opacity="1">6</text>
+<text x="812.0" y="563.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" font-weight="400" fill="#334155" opacity="1">[9, 8, 2]</text>
+<text x="910.0" y="563.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="11.4" font-weight="400" fill="#334155" opacity="1">(6,5)→(6,2)→(10,8)</text>
+<rect x="690" y="594" width="22" height="22" rx="6" fill="#db2777"/>
+<text x="724.0" y="611.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#111827" opacity="1">09</text>
+<text x="766.0" y="611.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#db2777" opacity="1">9</text>
+<text x="812.0" y="611.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" font-weight="400" fill="#334155" opacity="1">[9, 2, 3]</text>
+<text x="910.0" y="611.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="11.4" font-weight="400" fill="#334155" opacity="1">(6,5)→(10,8)→(4,8)</text>
+<rect x="690" y="642" width="22" height="22" rx="6" fill="#4f46e5"/>
+<text x="724.0" y="659.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#111827" opacity="1">10</text>
+<text x="766.0" y="659.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800" fill="#4f46e5" opacity="1">2</text>
+<text x="812.0" y="659.0" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" font-weight="400" fill="#334155" opacity="1">[9, 3, 5]</text>
+<text x="910.0" y="659.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="11.4" font-weight="400" fill="#334155" opacity="1">(6,5)→(4,8)→(0,12)</text>
+<line x1="690.0" y1="684.0" x2="1230.0" y2="684.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="690.0" y="716.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.4" font-weight="800" fill="#111827" opacity="1">面积账：120 − 缺角 24 − 洞 12 = 84；</text>
+<text x="690.0" y="743.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.4" font-weight="400" fill="#475569" opacity="1">十块面积：3+4+10+16+8+12+14+6+9+2 = 84，deviation = 0。</text>
+<text x="690.0" y="770.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.4" font-weight="400" fill="#475569" opacity="1">编号账：holes=[7] 是洞圈起点；输出实际使用外圈 0 与洞圈收回点 11，</text>
+<text x="690.0" y="797.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.4" font-weight="400" fill="#475569" opacity="1">重复编号 6、7 不进入任何切块。</text>
+<text x="690.0" y="824.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.4" font-weight="400" fill="#475569" opacity="1">拓扑账：10 条边界边各出现一次，10 条内部边各被两个三角形共享。</text>
+<text x="690.0" y="851.0" text-anchor="start" font-family="'Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','WenQuanYi Micro Hei',system-ui,sans-serif" font-size="12.4" font-weight="400" fill="#475569" opacity="1">洞心 (4,3.5) 严格在洞内且不属于任何切块；到 (2,2)、(6,5) 的 d² 均为 6.25，合计 12.5。</text>
+</svg>

@@ -1,0 +1,793 @@
+{
+  "generatedAt": "2026-12-02T23:31:42.330Z",
+  "task": "ring-flat-lab",
+  "geometry": {
+    "rings": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    ],
+    "flatVertices": [
+      0,
+      0,
+      10,
+      0,
+      10,
+      8,
+      4,
+      8,
+      4,
+      12,
+      0,
+      12,
+      0,
+      0,
+      2,
+      2,
+      6,
+      2,
+      6,
+      5,
+      2,
+      5,
+      2,
+      2
+    ],
+    "holes": [
+      7
+    ],
+    "dimensions": 2,
+    "duplicateNumbering": {
+      "outerOpeningIndex": 0,
+      "outerClosingDuplicateIndex": 6,
+      "holeOpeningIndex": 7,
+      "holeClosingDuplicateIndex": 11
+    }
+  },
+  "ledger": {
+    "boundingRectangle": {
+      "width": 10,
+      "height": 12,
+      "area": 120
+    },
+    "missingCorner": {
+      "x0": 4,
+      "y0": 8,
+      "x1": 10,
+      "y1": 12,
+      "width": 6,
+      "height": 4,
+      "area": 24
+    },
+    "outerBoard": {
+      "area": 96
+    },
+    "hole": {
+      "x0": 2,
+      "y0": 2,
+      "x1": 6,
+      "y1": 5,
+      "width": 4,
+      "height": 3,
+      "area": 12,
+      "center": [
+        4,
+        3.5
+      ]
+    },
+    "materialArea": 84
+  },
+  "areas": {
+    "boundingRectangle": 120,
+    "missingCorner": 24,
+    "outerBoardWritten": 96,
+    "holeWritten": 12,
+    "material": 84,
+    "pieceSum": 84
+  },
+  "pieces": [
+    {
+      "number": 1,
+      "indices": [
+        0,
+        11,
+        10
+      ],
+      "coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "area": 3,
+      "shoelaceTerms": [
+        0,
+        6,
+        0
+      ],
+      "computedArea": 3,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 2,
+      "indices": [
+        8,
+        11,
+        0
+      ],
+      "coordinates": [
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "area": 4,
+      "shoelaceTerms": [
+        8,
+        0,
+        0
+      ],
+      "computedArea": 4,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 3,
+      "indices": [
+        8,
+        0,
+        1
+      ],
+      "coordinates": [
+        [
+          6,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0
+        ]
+      ],
+      "area": 10,
+      "shoelaceTerms": [
+        0,
+        0,
+        20
+      ],
+      "computedArea": 10,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 4,
+      "indices": [
+        8,
+        1,
+        2
+      ],
+      "coordinates": [
+        [
+          6,
+          2
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          8
+        ]
+      ],
+      "area": 16,
+      "shoelaceTerms": [
+        -20,
+        80,
+        -28
+      ],
+      "computedArea": 16,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 5,
+      "indices": [
+        3,
+        4,
+        5
+      ],
+      "coordinates": [
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "area": 8,
+      "shoelaceTerms": [
+        16,
+        48,
+        -48
+      ],
+      "computedArea": 8,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 6,
+      "indices": [
+        5,
+        0,
+        10
+      ],
+      "coordinates": [
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "area": 12,
+      "shoelaceTerms": [
+        0,
+        0,
+        24
+      ],
+      "computedArea": 12,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 7,
+      "indices": [
+        5,
+        10,
+        9
+      ],
+      "coordinates": [
+        [
+          0,
+          12
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "area": 14,
+      "shoelaceTerms": [
+        -24,
+        -20,
+        72
+      ],
+      "computedArea": 14,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 8,
+      "indices": [
+        9,
+        8,
+        2
+      ],
+      "coordinates": [
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          10,
+          8
+        ]
+      ],
+      "area": 6,
+      "shoelaceTerms": [
+        -18,
+        28,
+        2
+      ],
+      "computedArea": 6,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 9,
+      "indices": [
+        9,
+        2,
+        3
+      ],
+      "coordinates": [
+        [
+          6,
+          5
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      "area": 9,
+      "shoelaceTerms": [
+        -2,
+        48,
+        -28
+      ],
+      "computedArea": 9,
+      "matchesStatedArea": true
+    },
+    {
+      "number": 10,
+      "indices": [
+        9,
+        3,
+        5
+      ],
+      "coordinates": [
+        [
+          6,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "area": 2,
+      "shoelaceTerms": [
+        28,
+        48,
+        -72
+      ],
+      "computedArea": 2,
+      "matchesStatedArea": true
+    }
+  ],
+  "handLedger": {
+    "7": {
+      "terms": [
+        -24,
+        -20,
+        72
+      ],
+      "sum": 28,
+      "area": 14
+    },
+    "9": {
+      "terms": [
+        -2,
+        48,
+        -28
+      ],
+      "sum": 18,
+      "area": 9
+    },
+    "10": {
+      "terms": [
+        28,
+        48,
+        -72
+      ],
+      "sum": 4,
+      "area": 2
+    }
+  },
+  "earcut": {
+    "triangleCount": 10,
+    "indices": [
+      0,
+      11,
+      10,
+      8,
+      11,
+      0,
+      8,
+      0,
+      1,
+      8,
+      1,
+      2,
+      3,
+      4,
+      5,
+      5,
+      0,
+      10,
+      5,
+      10,
+      9,
+      9,
+      8,
+      2,
+      9,
+      2,
+      3,
+      9,
+      3,
+      5
+    ],
+    "canonicalIndices": [
+      0,
+      11,
+      10,
+      8,
+      11,
+      0,
+      8,
+      0,
+      1,
+      8,
+      1,
+      2,
+      3,
+      4,
+      5,
+      5,
+      0,
+      10,
+      5,
+      10,
+      9,
+      9,
+      8,
+      2,
+      9,
+      2,
+      3,
+      9,
+      3,
+      5
+    ],
+    "exactCanonicalMatch": true,
+    "deviation": 0
+  },
+  "edgeLedger": {
+    "boundary": [
+      {
+        "edge": "0-1",
+        "count": 1,
+        "ok": true
+      },
+      {
+        "edge": "1-2",
+        "count": 1,
+        "ok": true
+      },
+      {
+        "edge": "2-3",
+        "count": 1,
+        "ok": true
+      },
+      {
+        "edge": "3-4",
+        "count": 1,
+        "ok": true
+      },
+      {
+        "edge": "4-5",
+        "count": 1,
+        "ok": true
+      },
+      {
+        "edge": "0-5",
+        "count": 1,
+        "ok": true
+      },
+      {
+        "edge": "10-11",
+        "count": 1,
+        "ok": true
+      },
+      {
+        "edge": "9-10",
+        "count": 1,
+        "ok": true
+      },
+      {
+        "edge": "8-9",
+        "count": 1,
+        "ok": true
+      },
+      {
+        "edge": "8-11",
+        "count": 1,
+        "ok": true
+      }
+    ],
+    "interior": [
+      {
+        "edge": "0-11",
+        "count": 2,
+        "ok": true
+      },
+      {
+        "edge": "0-10",
+        "count": 2,
+        "ok": true
+      },
+      {
+        "edge": "0-8",
+        "count": 2,
+        "ok": true
+      },
+      {
+        "edge": "1-8",
+        "count": 2,
+        "ok": true
+      },
+      {
+        "edge": "2-8",
+        "count": 2,
+        "ok": true
+      },
+      {
+        "edge": "3-5",
+        "count": 2,
+        "ok": true
+      },
+      {
+        "edge": "5-10",
+        "count": 2,
+        "ok": true
+      },
+      {
+        "edge": "5-9",
+        "count": 2,
+        "ok": true
+      },
+      {
+        "edge": "2-9",
+        "count": 2,
+        "ok": true
+      },
+      {
+        "edge": "3-9",
+        "count": 2,
+        "ok": true
+      }
+    ]
+  },
+  "holeCenter": {
+    "point": [
+      4,
+      3.5
+    ],
+    "insideHole": true,
+    "coveredByPieceNumber": 0,
+    "diagonalDistances": [
+      {
+        "index": 11,
+        "point": [
+          2,
+          2
+        ],
+        "label": "洞圈末尾收回的起点",
+        "squaredDistance": 6.25
+      },
+      {
+        "index": 9,
+        "point": [
+          6,
+          5
+        ],
+        "label": "洞圈右上角",
+        "squaredDistance": 6.25
+      },
+      {
+        "sum": 12.5
+      }
+    ]
+  },
+  "rotations": [
+    {
+      "rotation": 0,
+      "triangleCount": 10,
+      "deviation": 0
+    },
+    {
+      "rotation": 90,
+      "triangleCount": 10,
+      "deviation": 0
+    },
+    {
+      "rotation": 180,
+      "triangleCount": 10,
+      "deviation": 0
+    },
+    {
+      "rotation": 270,
+      "triangleCount": 10,
+      "deviation": 0
+    }
+  ],
+  "checks": [
+    {
+      "name": "平坦表有 24 个数、12 个点，维度为 2",
+      "ok": true,
+      "detail": "numbers=24, dim=2"
+    },
+    {
+      "name": "洞起点编号仍是 7",
+      "ok": true,
+      "detail": "holes=[7]"
+    },
+    {
+      "name": "10×12 整块面积为 120",
+      "ok": true,
+      "detail": "120"
+    },
+    {
+      "name": "缺角 6×4 面积为 24，外圈台面面积为 96",
+      "ok": true,
+      "detail": "missing=24, outer=96"
+    },
+    {
+      "name": "洞 4×3 面积为 12，台面剩余面积为 84",
+      "ok": true,
+      "detail": "hole=12, material=84"
+    },
+    {
+      "name": "Earcut 精确返回题面十块的指数和次序",
+      "ok": true,
+      "detail": "0,11,10,8,11,0,8,0,1,8,1,2,3,4,5,5,0,10,5,10,9,9,8,2,9,2,3,9,3,5"
+    },
+    {
+      "name": "十块面积依次为 3,4,10,16,8,12,14,6,9,2",
+      "ok": true,
+      "detail": "3,4,10,16,8,12,14,6,9,2"
+    },
+    {
+      "name": "十块面积之和为 84",
+      "ok": true,
+      "detail": "84"
+    },
+    {
+      "name": "deviation 对带洞多边形为 0",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "第 7 块鞋带账为 -24,-20,72，和 28，面积 14",
+      "ok": true,
+      "detail": "[-24,-20,72]"
+    },
+    {
+      "name": "第 9 块鞋带账为 -2,48,-28，和 18，面积 9",
+      "ok": true,
+      "detail": "[-2,48,-28]"
+    },
+    {
+      "name": "第 10 块鞋带账为 28,48,-72，和 4，面积 2",
+      "ok": true,
+      "detail": "[28,48,-72]"
+    },
+    {
+      "name": "外圈末尾重复编号 6 和洞圈开头编号 7 不进入任何切块",
+      "ok": true,
+      "detail": "uses6=false, uses7=false"
+    },
+    {
+      "name": "切块使用外圈开头编号 0 和洞圈末尾重复编号 11",
+      "ok": true,
+      "detail": "uses0=true, uses11=true"
+    },
+    {
+      "name": "十条真实边界边各出现一次",
+      "ok": true,
+      "detail": "0-1×1 1-2×1 2-3×1 3-4×1 4-5×1 0-5×1 10-11×1 9-10×1 8-9×1 8-11×1"
+    },
+    {
+      "name": "十条内部边各被两个三角形共享",
+      "ok": true,
+      "detail": "0-11×2 0-10×2 0-8×2 1-8×2 2-8×2 3-5×2 5-10×2 5-9×2 2-9×2 3-9×2"
+    },
+    {
+      "name": "洞心 (4,3.5) 严格位于洞内且不属于任何切块",
+      "ok": true,
+      "detail": "insideHole=true, coveredByPiece=0"
+    },
+    {
+      "name": "洞心到 (2,2) 与 (6,5) 的平方距离均为 6.25，合计 12.5",
+      "ok": true,
+      "detail": "6.25+6.25=12.5"
+    },
+    {
+      "name": "四个基数旋转都保持十块且 deviation 为 0",
+      "ok": true,
+      "detail": "0°:10/0 90°:10/0 180°:10/0 270°:10/0"
+    }
+  ]
+}

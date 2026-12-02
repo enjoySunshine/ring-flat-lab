@@ -58,7 +58,8 @@
         "issue149": 2,
         "issue142": 4,
         "issue186": 41,
-        "issue147": 30
+        "issue147": 30,
+        "ring-flat": 10
     },
     "errors": {
         "dude": 2e-15,

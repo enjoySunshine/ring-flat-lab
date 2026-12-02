@@ -15,6 +15,9 @@
   ],
   "scripts": {
     "test": "node --test",
+    "test:ring-flat": "node --test test/ring-flat.test.js",
+    "ring-flat:verify": "node verify/ring-flat.mjs",
+    "ring-flat:render": "node scripts/render-ring-flat.mjs",
     "bench": "node bench/bench-tiles.js",
     "build": "rollup -c",
     "prepublishOnly": "npm test && npm run build",
